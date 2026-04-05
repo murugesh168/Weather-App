@@ -1,16 +1,32 @@
-# React + Vite
+# Weather App ☀️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive weather application built with React and Vite that provides real-time weather information for any location around the world.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🌡️ **Real-time Weather Data** - Get current weather conditions including temperature, humidity, and wind speed
+- 🔍 **Search Functionality** - Search for weather information by city name
+- 📍 **Geolocation Support** - Get weather for your current location automatically
+- 📱 **Responsive Design** - Works seamlessly on desktop, tablet, and mobile devices
+- 🎨 **Clean UI** - Intuitive and user-friendly interface
+- ⚡ **Fast Performance** - Built with Vite for optimal loading and development experience
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend Framework**: React
+- **Build Tool**: Vite
+- **Styling**: CSS/Tailwind CSS (or your preferred styling solution)
+- **Weather API**: [Your API choice - e.g., OpenWeatherMap, WeatherAPI, etc.]
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/murugesh168/Weather-App.git
+cd Weather-App
